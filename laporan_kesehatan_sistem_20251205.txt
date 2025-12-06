@@ -1,0 +1,435 @@
+============================= 
+HEALTH CHECK - Fri 12/05/2025  0:05:40.36 
+============================= 
+ 
+[1] INFORMASI SISTEM 
+
+Host Name:                     LAPTOP-P353KG5R
+OS Name:                       Microsoft Windows 11 Home Single Language
+OS Version:                    10.0.26100 N/A Build 26100
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              asus
+Registered Organization:       N/A
+Product ID:                    00342-42757-07791-AAOEM
+Original Install Date:         8/31/2025, 2:46:26 AM
+System Boot Time:              11/20/2025, 4:27:44 PM
+System Manufacturer:           ASUSTeK COMPUTER INC.
+System Model:                  ASUS Vivobook 16 V3607VU_V3607VU
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: Intel64 Family 6 Model 186 Stepping 2 GenuineIntel ~2200 Mhz
+BIOS Version:                  American Megatrends International, LLC. V3607VU.301, 3/13/2025
+Windows Directory:             C:\Windows
+System Directory:              C:\Windows\system32
+Boot Device:                   \Device\HarddiskVolume1
+System Locale:                 en-us;English (United States)
+Input Locale:                  en-us;English (United States)
+Time Zone:                     (UTC+08:00) Kuala Lumpur, Singapore
+Total Physical Memory:         15,980 MB
+Available Physical Memory:     3,520 MB
+Virtual Memory: Max Size:      24,684 MB
+Virtual Memory: Available:     6,780 MB
+Virtual Memory: In Use:        17,904 MB
+Page File Location(s):         C:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\LAPTOP-P353KG5R
+Hotfix(s):                     3 Hotfix(s) Installed.
+                               [01]: KB5066131
+                               [02]: KB5068861
+                               [03]: KB5067035
+Network Card(s):               3 NIC(s) Installed.
+                               [01]: Realtek 8852BE Wireless LAN WiFi 6 PCI-E NIC
+                                     Connection Name: Wi-Fi
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     10.77.131.97
+                                     IP address(es)
+                                     [01]: 10.77.131.89
+                                     [02]: fe80::b007:a20c:aa37:42ce
+                               [02]: VirtualBox Host-Only Ethernet Adapter
+                                     Connection Name: Ethernet 2
+                                     DHCP Enabled:    No
+                                     IP address(es)
+                                     [01]: 192.168.56.1
+                                     [02]: fe80::9b85:aca3:2ef7:27f1
+                               [03]: TAP-Windows Adapter V9
+                                     Connection Name: McAfee VPN
+                                     Status:          Media disconnected
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                                     Base Virtualization Support
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     Secure Boot
+                                     DMA Protection
+                                     UEFI Code Readonly
+                                     SMM Security Mitigations 1.0
+                                     Mode Based Execution Control
+                                     APIC Virtualization
+                               Services Configured:
+                                     Hypervisor enforced Code Integrity
+                               Services Running:
+                                     Hypervisor enforced Code Integrity
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Off
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+ 
+[2] CEK DISK 
+Access Denied as you do not have sufficient privileges or
+the disk may be locked by another process.
+You have to invoke this utility running in elevated mode
+and make sure the disk is unlocked.
+ 
+[3] MONITOR PROSES 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0      3,204 K
+Secure System                  188 Services                   0     63,868 K
+Registry                       232 Services                   0     61,384 K
+smss.exe                       764 Services                   0        524 K
+csrss.exe                     1204 Services                   0      3,352 K
+wininit.exe                   1312 Services                   0      1,328 K
+services.exe                  1388 Services                   0      9,148 K
+LsaIso.exe                    1408 Services                   0      1,804 K
+lsass.exe                     1416 Services                   0     24,824 K
+fontdrvhost.exe               1500 Services                   0      1,364 K
+svchost.exe                   1576 Services                   0     56,688 K
+WUDFHost.exe                  1608 Services                   0      6,160 K
+svchost.exe                   1684 Services                   0     20,624 K
+svchost.exe                   1732 Services                   0      5,592 K
+WUDFHost.exe                  1776 Services                   0      7,172 K
+svchost.exe                   1996 Services                   0      1,340 K
+svchost.exe                   2000 Services                   0      3,608 K
+svchost.exe                   2032 Services                   0     10,392 K
+svchost.exe                   1052 Services                   0      2,696 K
+svchost.exe                   1196 Services                   0      3,560 K
+WUDFHost.exe                  2088 Services                   0      6,592 K
+svchost.exe                   2096 Services                   0      7,128 K
+svchost.exe                   2236 Services                   0      6,900 K
+svchost.exe                   2292 Services                   0      6,796 K
+svchost.exe                   2300 Services                   0      6,056 K
+svchost.exe                   2372 Services                   0      5,252 K
+svchost.exe                   2480 Services                   0     11,180 K
+svchost.exe                   2524 Services                   0      6,148 K
+IntelCpHDCPSvc.exe            2556 Services                   0      1,836 K
+svchost.exe                   2596 Services                   0      5,232 K
+svchost.exe                   2620 Services                   0     17,964 K
+svchost.exe                   2680 Services                   0      1,936 K
+svchost.exe                   2692 Services                   0      5,052 K
+svchost.exe                   2788 Services                   0      8,908 K
+svchost.exe                   2812 Services                   0      3,476 K
+svchost.exe                   2972 Services                   0      7,532 K
+NVDisplay.Container.exe       3436 Services                   0     19,736 K
+svchost.exe                   3484 Services                   0     15,116 K
+svchost.exe                   3536 Services                   0      1,764 K
+svchost.exe                   3544 Services                   0      8,176 K
+svchost.exe                   3552 Services                   0      4,844 K
+Memory Compression            3644 Services                   0    998,200 K
+svchost.exe                   3672 Services                   0      6,072 K
+svchost.exe                   3720 Services                   0      4,272 K
+svchost.exe                   3728 Services                   0      6,168 K
+svchost.exe                   3824 Services                   0     12,664 K
+svchost.exe                   3856 Services                   0      3,628 K
+svchost.exe                   3956 Services                   0     35,308 K
+svchost.exe                   3984 Services                   0      7,328 K
+svchost.exe                   4044 Services                   0     14,952 K
+svchost.exe                   4076 Services                   0      7,828 K
+AsusOptimization.exe          4084 Services                   0      5,692 K
+svchost.exe                   4092 Services                   0     14,008 K
+AvastSvc.exe                  3848 Services                   0     73,732 K
+svchost.exe                   4144 Services                   0      2,676 K
+aswToolsSvc.exe               4244 Services                   0     30,016 K
+svchost.exe                   4328 Services                   0     28,732 K
+spoolsv.exe                   4592 Services                   0      9,256 K
+svchost.exe                   4656 Services                   0     12,364 K
+WmiPrvSE.exe                  4780 Services                   0     10,564 K
+svchost.exe                   4804 Services                   0      3,468 K
+WmiPrvSE.exe                  4868 Services                   0     45,384 K
+svchost.exe                   5012 Services                   0      1,296 K
+svchost.exe                   5048 Services                   0      4,568 K
+AsusPTPService.exe            5044 Services                   0      2,136 K
+armsvc.exe                    4712 Services                   0      1,240 K
+AsusScreenXpertHostServic     5124 Services                   0     20,376 K
+AsusSoftwareManager.exe       5132 Services                   0     15,012 K
+aminstantservice.exe          5140 Services                   0      3,204 K
+AsusSystemDiagnosis.exe       5148 Services                   0      2,568 K
+AsusSwitch.exe                5156 Services                   0      2,428 K
+AsusSystemAnalysis.exe        5168 Services                   0     10,084 K
+AdskLicensingService.exe      5180 Services                   0     23,220 K
+AsusAppService.exe            5200 Services                   0     25,144 K
+DiracAudSrv.exe               5288 Services                   0      2,168 K
+svchost.exe                   5316 Services                   0     49,844 K
+svchost.exe                   5324 Services                   0      4,388 K
+GlideXNearService.exe         5336 Services                   0      5,316 K
+ipfsvc.exe                    5348 Services                   0      1,844 K
+FNPLicensingService64.exe     5356 Services                   0      7,664 K
+GlideXRemoteService.exe       5372 Services                   0      2,908 K
+GlideXService.exe             5396 Services                   0      5,900 K
+GlideXServiceExt.exe          5404 Services                   0      2,644 K
+svchost.exe                   5428 Services                   0     42,780 K
+OneApp.IGCC.WinService.ex     5504 Services                   0      7,852 K
+svchost.exe                   5568 Services                   0      7,220 K
+jhi_service.exe               5584 Services                   0      1,072 K
+IntelAudioService.exe         5600 Services                   0      7,392 K
+cer_service.exe               5624 Services                   0     15,304 K
+ipf_uf.exe                    5704 Services                   0      2,256 K
+RstMwService.exe              5756 Services                   0        988 K
+WMIRegistrationService.ex     5796 Services                   0      2,256 K
+svchost.exe                   5804 Services                   0      6,268 K
+svchost.exe                   5812 Services                   0      1,068 K
+RtkAudUService64.exe          5820 Services                   0      6,240 K
+AdskAccessServiceHost.exe     5852 Services                   0     10,884 K
+RtkBtManServ.exe              5880 Services                   0      2,920 K
+svchost.exe                   5904 Services                   0     15,584 K
+svchost.exe                   6004 Services                   0      1,836 K
+aswEngSrv.exe                 7016 Services                   0     26,676 K
+svchost.exe                   9376 Services                   0     21,004 K
+svchost.exe                   9700 Services                   0     20,884 K
+AggregatorHost.exe            9980 Services                   0      3,392 K
+svchost.exe                  10372 Services                   0     20,340 K
+svchost.exe                  10724 Services                   0      4,916 K
+RtkAudUService64.exe         10748 Services                   0      4,856 K
+svchost.exe                  12128 Services                   0     18,312 K
+svchost.exe                  11492 Services                   0      9,836 K
+svchost.exe                  12312 Services                   0     15,568 K
+svchost.exe                  16088 Services                   0      7,356 K
+SecurityHealthService.exe     8768 Services                   0     13,532 K
+svchost.exe                  16900 Services                   0      4,200 K
+svchost.exe                  17208 Services                   0      7,936 K
+svchost.exe                  22744 Services                   0     16,016 K
+svchost.exe                  22820 Services                   0     16,260 K
+mc-vpn.exe                   22036 Services                   0     11,196 K
+svchost.exe                  23472 Services                   0     10,520 K
+svchost.exe                   2148 Services                   0      8,564 K
+svchost.exe                  19904 Services                   0     16,800 K
+unsecapp.exe                 11000 Services                   0      3,488 K
+svchost.exe                  23112 Services                   0      2,868 K
+svchost.exe                  11500 Services                   0      1,848 K
+svchost.exe                  23480 Services                   0      1,548 K
+svchost.exe                   3764 Services                   0      5,140 K
+svchost.exe                  22928 Services                   0      3,772 K
+svchost.exe                  15616 Services                   0      7,176 K
+adb.exe                      23052 Services                   0      3,212 K
+svchost.exe                  17248 Services                   0      4,364 K
+FileSyncHelper.exe            7952 Services                   0     14,632 K
+svchost.exe                   9508 Services                   0      2,536 K
+OfficeClickToRun.exe         23540 Services                   0     20,288 K
+SearchIndexer.exe            20092 Services                   0     34,260 K
+svchost.exe                  10484 Services                   0      3,476 K
+MpDefenderCoreService.exe    19576 Services                   0     14,752 K
+MsMpEng.exe                  10988 Services                   0    303,308 K
+NisSrv.exe                   18384 Services                   0      4,736 K
+AsusScreenXpertUserUI.exe    25568                           22         32 K
+svchost.exe                   3112 Services                   0      1,392 K
+dasHost.exe                  25572 Services                   0      3,844 K
+dasHost.exe                  23704 Services                   0        996 K
+mc-fw-host.exe               12672 Services                   0     98,096 K
+mc-vpn.exe                   12544 Services                   0     12,336 K
+svchost.exe                  11324 Services                   0      2,384 K
+servicehost.exe              29236 Services                   0     26,872 K
+svchost.exe                  21736 Services                   0     13,756 K
+svchost.exe                  30196 Services                   0     15,456 K
+csrss.exe                    38824 Console                   37      4,212 K
+winlogon.exe                 39840 Console                   37      7,092 K
+fontdrvhost.exe               8072 Console                   37      3,428 K
+dwm.exe                      39164 Console                   37    143,868 K
+NVDisplay.Container.exe      24788 Console                   37     23,376 K
+ipf_helper.exe               31768 Console                   37      6,464 K
+AsusOptimizationStartupTa     3924 Console                   37      7,304 K
+svchost.exe                   6504 Services                   0      1,396 K
+uihost.exe                   37444 Console                   37     18,292 K
+mc-fw-host.exe               36216 Console                   37     18,868 K
+AsusHotkey.exe               35560 Console                   37      2,500 K
+AsusScreenXpertUI.exe        35980 Console                   37     26,912 K
+sihost.exe                    6976 Console                   37     27,364 K
+svchost.exe                  38384 Console                   37     21,836 K
+taskhostw.exe                17448 Console                   37     15,220 K
+svchost.exe                  13024 Console                   37      1,452 K
+svchost.exe                  37428 Console                   37     27,260 K
+taskhostw.exe                12208 Console                   37     17,164 K
+CrossDeviceResume.exe        13432 Console                   37     25,744 K
+svchost.exe                  30276 Console                   37     17,500 K
+svchost.exe                  14160 Console                   37     10,640 K
+Widgets.exe                  10624 Console                   37     37,356 K
+AsusScreenXpertReunion.ex    39280 Console                   37     24,240 K
+AsusScreenXpertUserUI.exe    33604 Console                   37      4,192 K
+ctfmon.exe                   35940 Console                   37     26,344 K
+SecurityHealthSystray.exe    38636 Console                   37      4,508 K
+RtkAudUService64.exe         15504 Console                   37      5,980 K
+AdskAccessService.exe        33100 Console                   37      9,364 K
+AdskIdentityManager.exe      19392 Console                   37     17,000 K
+AdskAccessCore.exe           39616 Console                   37     30,428 K
+AdskAccessUIHost.exe         23036 Console                   37     35,276 K
+AdskAccessUIHost.exe          6104 Console                   37     15,176 K
+AdskAccessUIHost.exe          9532 Console                   37     17,680 K
+AdskAccessUIHost.exe          9992 Console                   37     32,848 K
+AsusSoftwareManagerAgent.    32260 Console                   37     18,940 K
+BackgroundTaskUWP.exe        31904 Console                   37      3,004 K
+AsusOSD.exe                  11336 Console                   37      7,916 K
+OneDrive.exe                 32092 Console                   37    115,168 K
+WidgetService.exe             8044 Console                   37      5,204 K
+msedgewebview2.exe           17680 Console                   37     14,372 K
+msedgewebview2.exe           18980 Console                   37      6,448 K
+msedgewebview2.exe           24236 Console                   37      6,728 K
+msedgewebview2.exe           16240 Console                   37      6,960 K
+msedgewebview2.exe           36656 Console                   37        640 K
+msedgewebview2.exe            9060 Console                   37      1,340 K
+E_YATILUE.EXE                13972 Console                   37      5,232 K
+svchost.exe                  29704 Console                   37     12,604 K
+svchost.exe                  34836 Console                   37      3,856 K
+MoNotificationUx.exe         33240 Console                   37      3,036 K
+browser_assistant.exe        32792 Console                   37     15,584 K
+browser_assistant.exe         7172 Console                   37      7,012 K
+unsecapp.exe                 12552 Console                   37      2,156 K
+svchost.exe                   4320 Console                   37      5,024 K
+Canva.exe                     9944 Console                   37     10,200 K
+Canva.exe                     3116 Console                   37     13,404 K
+M365Copilot.exe              31968 Console                   37     33,900 K
+RuntimeBroker.exe            24724 Console                   37      3,548 K
+msedgewebview2.exe           39560 Console                   37     22,176 K
+msedgewebview2.exe           24532 Console                   37      6,472 K
+msedgewebview2.exe           29412 Console                   37     10,716 K
+msedgewebview2.exe           33420 Console                   37     12,384 K
+msedgewebview2.exe           14128 Console                   37      5,308 K
+msedgewebview2.exe           28820 Console                   37      5,936 K
+WhatsApp.exe                 19312 Console                   37     19,968 K
+FileCoAuth.exe               11920 Console                   37     25,552 K
+msedgewebview2.exe           20332 Console                   37      5,680 K
+CrossDeviceService.exe       32212 Console                   37     37,980 K
+RuntimeBroker.exe            36292 Console                   37      4,368 K
+RuntimeBroker.exe            12004 Console                   37     17,792 K
+Copilot.exe                  29336 Console                   37     81,224 K
+ONENOTEM.EXE                  8884 Console                   37      4,564 K
+GenuineService.exe            2464 Console                   37     26,148 K
+ApplicationFrameHost.exe     39596 Console                   37     29,588 K
+SystemSettings.exe            2416 Console                   37      1,668 K
+UserOOBEBroker.exe            6440 Console                   37      4,152 K
+AppActions.exe                2968 Console                   37     16,556 K
+OneDrive.Sync.Service.exe     2396 Console                   37     18,968 K
+chrome.exe                   35100 Console                   37    296,448 K
+chrome.exe                   17628 Console                   37      5,956 K
+chrome.exe                    2344 Console                   37    154,740 K
+chrome.exe                    8204 Console                   37     59,536 K
+chrome.exe                    1800 Console                   37     14,200 K
+chrome.exe                   10816 Console                   37     60,288 K
+cmd.exe                       7328 Console                   37      2,652 K
+cmd.exe                       6108 Console                   37      2,684 K
+conhost.exe                  39784 Console                   37      6,036 K
+conhost.exe                  36464 Console                   37      6,164 K
+browserhost.exe              18188 Console                   37      7,848 K
+mc-extn-browserhost.exe      24796 Console                   37     10,552 K
+chrome.exe                   19892 Console                   37    156,392 K
+RuntimeBroker.exe            39712 Console                   37     21,168 K
+VirtualBox.exe               25672 Console                   37     48,440 K
+VBoxSVC.exe                  29924 Console                   37     15,520 K
+VBoxSDS.exe                  28932 Services                   0      8,020 K
+acad.exe                     35396 Console                   37  1,329,712 K
+msedgewebview2.exe           17384 Console                   37     84,104 K
+msedgewebview2.exe            3932 Console                   37      9,240 K
+msedgewebview2.exe            8728 Console                   37     60,840 K
+msedgewebview2.exe            8968 Console                   37     27,992 K
+msedgewebview2.exe           37368 Console                   37     15,440 K
+msedgewebview2.exe           14132 Console                   37     30,664 K
+msedgewebview2.exe           22412 Console                   37     64,564 K
+AdskLicensingAgent.exe       37256 Console                   37     24,368 K
+msedgewebview2.exe           31232 Console                   37     61,796 K
+AdskLicensingAgent.exe        6292 Console                   37     20,140 K
+ShellHost.exe                26020 Console                   37     29,440 K
+chrome.exe                   35824 Console                   37     38,216 K
+RuntimeBroker.exe            22932 Console                   37     42,056 K
+chrome.exe                   33408 Console                   37    353,112 K
+chrome.exe                   24672 Console                   37     16,820 K
+chrome.exe                   24204 Console                   37     72,220 K
+chrome.exe                   32440 Console                   37     22,864 K
+chrome.exe                   14224 Console                   37     53,168 K
+chrome.exe                   35648 Console                   37     40,216 K
+SDXHelper.exe                29376 Console                   37     32,720 K
+chrome.exe                   16944 Console                   37     48,528 K
+chrome.exe                   36920 Console                   37     62,724 K
+chrome.exe                   30280 Console                   37    123,688 K
+svchost.exe                   9192 Console                   37      9,760 K
+RtkUWP.exe                    2268 Console                   37     63,228 K
+RuntimeBroker.exe            34552 Console                   37     13,692 K
+PhoneExperienceHost.exe      23864 Console                   37    150,348 K
+backgroundTaskHost.exe       11208 Console                   37     23,236 K
+msedge.exe                   17916 Console                   37    140,444 K
+msedge.exe                    1556 Console                   37     12,744 K
+msedge.exe                   28836 Console                   37     43,300 K
+msedge.exe                   25120 Console                   37     44,380 K
+msedge.exe                   35460 Console                   37     22,316 K
+msedge.exe                    6044 Console                   37     69,324 K
+msedge.exe                   19876 Console                   37     29,828 K
+explorer.exe                 31536 Console                   37    499,328 K
+ShellExperienceHost.exe      13732 Console                   37     79,820 K
+StartMenuExperienceHost.e    11312 Console                   37    122,192 K
+SearchHost.exe               27412 Console                   37    143,616 K
+msedgewebview2.exe           25588 Console                   37     11,632 K
+msedgewebview2.exe           32016 Console                   37     11,936 K
+msedgewebview2.exe           32100 Console                   37      5,416 K
+msedgewebview2.exe           37740 Console                   37      4,944 K
+msedgewebview2.exe           35320 Console                   37         28 K
+msedgewebview2.exe           23792 Console                   37        572 K
+TextInputHost.exe            18836 Console                   37    123,836 K
+LockApp.exe                  39264 Console                   37     88,256 K
+AcQMod.exe                   17604 Console                   37     39,036 K
+chrome.exe                    9892 Console                   37     45,276 K
+chrome.exe                   17228 Console                   37     59,224 K
+chrome.exe                   14124 Console                   37     68,264 K
+AcEventSync.exe              30136 Console                   37     44,936 K
+WINWORD.EXE                  38372 Console                   37    272,400 K
+aimgr.exe                    28776 Console                   37     25,816 K
+ai.exe                        8844 Console                   37     25,732 K
+svchost.exe                  36280 Services                   0     34,776 K
+chrome.exe                   35196 Console                   37    196,456 K
+dllhost.exe                  31324 Console                   37     28,988 K
+dllhost.exe                   3024 Console                   37     23,136 K
+dllhost.exe                  38560 Console                   37     22,660 K
+Notepad.exe                  31152 Console                   37    223,484 K
+MendeleyWordPlugin.exe       23988 Console                   37     20,880 K
+Photos.exe                   22720 Console                   37    216,972 K
+Photos.exe                   39604 Console                   37    147,532 K
+chrome.exe                   32540 Console                   37    462,124 K
+svchost.exe                   4764 Services                   0     60,836 K
+svchost.exe                  15328 Services                   0     15,104 K
+smartscreen.exe              29796 Console                   37     13,416 K
+cmd.exe                      35772 Console                   37     22,748 K
+conhost.exe                  15884 Console                   37     11,048 K
+OpenConsole.exe              29872 Console                   37     15,484 K
+WindowsTerminal.exe           9088 Console                   37    121,592 K
+TrustedInstaller.exe         26984 Services                   0     10,540 K
+TiWorker.exe                  3100 Services                   0     17,932 K
+svchost.exe                  36904 Services                   0     10,424 K
+audiodg.exe                  13176 Services                   0     22,584 K
+svchost.exe                  18528 Services                   0     11,256 K
+backgroundTaskHost.exe       18624 Console                   37     24,612 K
+SearchProtocolHost.exe       36836 Services                   0     19,912 K
+SearchFilterHost.exe         26204 Services                   0     12,336 K
+SearchFilterHost.exe         33680 Services                   0     13,048 K
+WmiPrvSE.exe                  2324 Services                   0     13,660 K
+chrome.exe                    8000 Console                   37     55,216 K
+chrome.exe                   37584 Console                   37     75,180 K
+chrome.exe                    4348 Console                   37     29,376 K
+tasklist.exe                 29916 Console                   37     13,940 K
+ 
+[4] ANALISIS 
+=== ANALISIS PROSES BERDASARKAN RAM === 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Memory Compression            3644 Services                   0    998,200 K
+MsMpEng.exe                  10988 Services                   0    303,444 K
+chrome.exe                   35100 Console                   37    296,448 K
+acad.exe                     35396 Console                   37  1,329,712 K
+chrome.exe                   33408 Console                   37    353,112 K
+explorer.exe                 31536 Console                   37    499,328 K
+WINWORD.EXE                  38372 Console                   37    272,400 K
+Notepad.exe                  31152 Console                   37    223,484 K
+Photos.exe                   22720 Console                   37    216,988 K
+chrome.exe                   32540 Console                   37    462,124 K
+ 
+--------------------------------------------------- 
+HEALTH CHECK SELESAI 
